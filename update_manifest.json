@@ -1,6 +1,6 @@
 {
-  "version": "1.00.4",
-  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.4/VizyonSoru_v1.00.4_Setup.exe",
-  "sha256": "e0288292909bddeb114fabe95db3a71ee02953730c1b05500b754397c3bbbdcd",
-  "notes": "Tarayıcı paneli yenilendi: adım satırı, görseller sırayla panoya gelir, yarıda kesilen yanıt birleştirilir, şablon kimliğiyle yanlış sohbet denetimi, panel yeri ve seçenekleri hatırlanır; kapanışta pano hatası giderildi."
+  "version": "1.00.3",
+  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.3/VizyonSoru_v1.00.3_Setup.exe",
+  "sha256": "136ee639803b5b93c3b7e65d7631f0ad46eedb88bb6bdce6d07eced4be7463cd",
+  "notes": "AI ile etiket önerisi (Kazanımlar ve Etiketler): etiketsiz sorular paketler hâlinde AI'a gider, kazanım + alt kazanım + zorluk önerisi onay sayfasına düşer. Ayarlar'a 'Etiket önerisi' görevi. Zorluk tahmini derse göre. Aynı saniyede açılan üretim bloklarının çakışması giderildi."
 }
