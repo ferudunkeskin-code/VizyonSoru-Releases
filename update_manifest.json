@@ -1,6 +1,6 @@
 {
-  "version": "1.00.3",
-  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.3/VizyonSoru_v1.00.3_Setup.exe",
-  "sha256": "136ee639803b5b93c3b7e65d7631f0ad46eedb88bb6bdce6d07eced4be7463cd",
+  "version": "1.00.5",
+  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.5/VizyonSoru_v1.00.5_Setup.exe",
+  "sha256": "46330c51446a2fe5204e24b6f04f0799deebeebf880f7da046aefbd10c9c2dea",
   "notes": "AI ile etiket önerisi (Kazanımlar ve Etiketler): etiketsiz sorular paketler hâlinde AI'a gider, kazanım + alt kazanım + zorluk önerisi onay sayfasına düşer. Ayarlar'a 'Etiket önerisi' görevi. Zorluk tahmini derse göre. Aynı saniyede açılan üretim bloklarının çakışması giderildi."
 }
