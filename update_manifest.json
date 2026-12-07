@@ -1,6 +1,7 @@
 {
-  "version": "1.00.5",
-  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.5/VizyonSoru_v1.00.5_Setup.exe",
-  "sha256": "46330c51446a2fe5204e24b6f04f0799deebeebf880f7da046aefbd10c9c2dea",
-  "notes": "AI ile etiket önerisi (Kazanımlar ve Etiketler): etiketsiz sorular paketler hâlinde AI'a gider, kazanım + alt kazanım + zorluk önerisi onay sayfasına düşer. Ayarlar'a 'Etiket önerisi' görevi. Zorluk tahmini derse göre. Aynı saniyede açılan üretim bloklarının çakışması giderildi."
+  "version": "1.00.6",
+  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.6/VizyonSoru_v1.00.6_Setup.exe",
+  "sha256": "dd813882603c5d2dc95095599531370356018086afda31756c9cfd8fbb9e0161",
+  "size_bytes": 90501194,
+  "notes": "Kazanım bazlı soru üretimi: bir kazanımda istenen sayıda soru, ÖSYM oranında zorluk, 9'a kadar ÖSYM örneği, istekte 5 soru; sorunlular 2. ve 3. turda yeniden. Aynı anda tek AI işi (diğer AI düğmeleri pasif), üretimi süren blok kilitli; düğmelerde fare üstündeyken açıklama. Planda zorluğu topluca bir artır/azalt; yeni hedef düzey \"zor+\" (ÖSYM'nin en zor soruları; kayıtta zor sayılır). Durdurulan blok \"Kaldığı yerden devam et\" ile sürer; \"Yeni sohbet\" pencereyi açar; paket hataları ve eksik sorular adıyla bildirilir."
 }
