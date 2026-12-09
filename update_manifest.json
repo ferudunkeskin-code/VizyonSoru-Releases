@@ -1,7 +1,7 @@
 {
-  "version": "1.00.7",
-  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.7/VizyonSoru_v1.00.7_Setup.exe",
-  "sha256": "dfaff731928e35e36c07402ffbce35f2ab57ecb42d1c0e8074b73f07508d6cc4",
-  "size_bytes": 96640923,
-  "notes": "Kazanımlar ve Etiketler → \"Öğretmene gönder\": branş öğretmeni için görselleri içinde tek dosyalık teyit sayfası (telefonda da açılır); öğretmen \"Uygun\" der ya da düzeltir, sonucu metin olarak yollar; \"Öğretmen dönüşünü yükle\" ile karşılaştırıp seçtiğiniz düzeltmeleri uygularsınız. \"Öğretmenle soru yaz\" sekmesi, \"Zorluğunu değiştirip türet…\" ve sesle çalışma (kaynak koddan)."
+  "version": "1.00.8",
+  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.8/VizyonSoru_v1.00.8_Setup.exe",
+  "sha256": "1ad2ec450564055bf0305afc53e4655e7f43efd6cbab7c1b9ed1a57a0a1d38ae",
+  "size_bytes": 96685674,
+  "notes": "AI ile Soru Üretimi → yeni \"Kazanım seti\" sekmesi: ana kazanımı seçin; yazar o kazanımın ÖSYM sorularını (9'a kadar) görerek ana soruyu, aynı sohbette kolay ve zor türevini yazar, her biri kör doğrulanır. Sonunda öğretmenler için taslak PDF: o kazanımın ÖSYM soruları + bizim üç sorumuz + çözümler ve değerlendirme satırları. Sorular onay bekleyen olarak girer; düzeltme \"Öğretmenle soru yaz\"da."
 }
