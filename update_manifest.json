@@ -1,7 +1,7 @@
 {
-  "version": "1.00.16",
-  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.16/VizyonSoru_v1.00.16_Setup.exe",
-  "sha256": "c8b2ecee2d8d63ff5367625b4021d0b4d02cc84b8cd4189874af2850f3a0d995",
-  "size_bytes": 97029557,
-  "notes": "İkiz üret: kazanım bloklarındaki numaralar artık hep 1, 2, 3 … (kazanımı değişen ikizler taşındıktan sonra kalan 2, 4, 6 … boşlukları kendiliğinden kapanır; şekiller ve denemelerdeki bağlantılar da güncellenir). AI ile Soru Üretimi sayfası artık pencereyi ekrandan taşırmaz: İkiz üret içeriği kaydırılabilir, kaynak düğmeleri iki satırda, uzun adlı açılır kutular sınırlı genişlikte."
+  "version": "1.00.17",
+  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.17/VizyonSoru_v1.00.17_Setup.exe",
+  "sha256": "3e25536715da59b84ac13e3cd1714065d04fa924f1433c142269822dd8c9bdfc",
+  "size_bytes": 97026576,
+  "notes": "Zorluk bantları Fizik'in 189 ÖSYM sorusuna göre ayarlandı: profil puanı 8'e kadar kolay, 9–13 orta, 14 ve üstü zor (eskiden 6 / 12)."
 }
