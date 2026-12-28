@@ -1,7 +1,7 @@
 {
-  "version": "1.00.17",
-  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.17/VizyonSoru_v1.00.17_Setup.exe",
-  "sha256": "3e25536715da59b84ac13e3cd1714065d04fa924f1433c142269822dd8c9bdfc",
-  "size_bytes": 97026576,
-  "notes": "Zorluk bantları Fizik'in 189 ÖSYM sorusuna göre ayarlandı: profil puanı 8'e kadar kolay, 9–13 orta, 14 ve üstü zor (eskiden 6 / 12)."
+  "version": "1.00.18",
+  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.18/VizyonSoru_v1.00.18_Setup.exe",
+  "sha256": "b2d8d17de4e266b1a8bb0bd556c6ee7dafb9e4f2fa11eff695f90c639fc4ea6a",
+  "size_bytes": 97059925,
+  "notes": "Yeni sade ekran: Kazanım Bazlı Soru Üret. Öğretmenle soru yaz, Kazanım seti ve İkiz üret tek yerde; ÖSYM sorusu ile ikizi yan yana, Onayla / Reddet / Düzenle. Düzenle: metin, şık, doğru cevap ve çözüm değişir ya da yazara düzelttirilir; kaydedilene kadar soru değişmez. Reddedilen sorular teste girmez. Zorluk bantları Fizik'e göre ayarlandı: puan 8'e kadar kolay, 9–13 orta, 14 ve üstü zor."
 }
