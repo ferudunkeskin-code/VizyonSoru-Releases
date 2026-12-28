@@ -1,7 +1,7 @@
 {
-  "version": "1.00.15",
-  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.15/VizyonSoru_v1.00.15_Setup.exe",
-  "sha256": "709f58225bce72c896193fc2dccf997a843d27aab40f995b8a70e6435134456e",
-  "size_bytes": 97036780,
-  "notes": "Yeni program simgesi: masaüstü kısayolu, exe dosyası, pencere ve görev çubuğu artık VizyonSoru simgesini (soru balonu) gösterir."
+  "version": "1.00.16",
+  "installer_url": "https://github.com/ferudunkeskin-code/VizyonSoru-Releases/releases/download/v1.00.16/VizyonSoru_v1.00.16_Setup.exe",
+  "sha256": "c8b2ecee2d8d63ff5367625b4021d0b4d02cc84b8cd4189874af2850f3a0d995",
+  "size_bytes": 97029557,
+  "notes": "İkiz üret: kazanım bloklarındaki numaralar artık hep 1, 2, 3 … (kazanımı değişen ikizler taşındıktan sonra kalan 2, 4, 6 … boşlukları kendiliğinden kapanır; şekiller ve denemelerdeki bağlantılar da güncellenir). AI ile Soru Üretimi sayfası artık pencereyi ekrandan taşırmaz: İkiz üret içeriği kaydırılabilir, kaynak düğmeleri iki satırda, uzun adlı açılır kutular sınırlı genişlikte."
 }
